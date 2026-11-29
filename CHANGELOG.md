@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- **Code blocks wrap long lines:** a long line in a fenced code block now wraps inside the block instead of adding a sideways scroll bar, so the whole block reads without scrolling. Long unbroken runs such as file paths break where they must.
+
 ## [1.7.0] - 2026-10-28
 
 ### Added

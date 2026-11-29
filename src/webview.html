@@ -233,7 +233,9 @@
 			border: 1px solid var(--vscode-widget-border, var(--vscode-panel-border));
 			border-radius: 4px;
 			padding: 12px;
-			overflow-x: auto;
+			/* Wrap long lines so the whole block reads without scrolling sideways; anywhere breaks unspaced runs such as paths */
+			white-space: pre-wrap;
+			overflow-wrap: anywhere;
 		}
 
 		code {
